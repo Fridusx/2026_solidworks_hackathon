@@ -1,0 +1,1 @@
+# 2026_solidworks_hackathon
